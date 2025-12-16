@@ -45,7 +45,7 @@ export default function Suppliers() {
   };
 
   return (
-    <div style={{ padding: 16 }}>
+    <div style={{ padding: 16 }} class="category">
       <h2>Suppliers</h2>
       {err && <div style={{ color: 'crimson' }}>{err}</div>}
 
@@ -58,7 +58,7 @@ export default function Suppliers() {
         {editingId && <button type="button" onClick={cancelEdit}>Cancel</button>}
       </form>
 
-      <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+      <table style={{ width: '100%'}}class="tabes">
         <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Email</th><th>Address</th><th>Actions</th></tr></thead>
         <tbody>
           {items.map(item => (

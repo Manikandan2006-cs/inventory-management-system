@@ -76,7 +76,7 @@ export default function Categories() {
   };
 
   return (
-    <div style={{ padding: 16 }}>
+    <div style={{ padding: 16 }} class="category">
       <h2>Categories</h2>
 
       {err && <div style={{ color: 'crimson', marginBottom: 8 }}>{err}</div>}
@@ -101,7 +101,7 @@ export default function Categories() {
       {loading ? (
         <div>Loading...</div>
       ) : (
-        <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+        <table style={{ width: '100%'}} class="tabes">
           <thead>
             <tr>
               <th style={{ textAlign: 'left' }}>ID</th>

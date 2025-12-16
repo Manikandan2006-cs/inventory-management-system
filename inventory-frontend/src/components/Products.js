@@ -61,7 +61,7 @@ export default function Products() {
   };
 
   return (
-    <div style={{ padding: 16 }}>
+    <div style={{ padding: 16 }} class="category">
       <h2>Products</h2>
       {err && <div style={{ color: 'crimson' }}>{err}</div>}
       <form onSubmit={submit} style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 8, marginBottom: 12 }}>
@@ -75,7 +75,7 @@ export default function Products() {
         {editingId && <button type="button" onClick={cancelEdit}>Cancel</button>}
       </form>
 
-      <table style={{ width: '100%', borderCollapse: 'collapse' }}>
+      <table style={{ width: '100%'}}class="tabes">
         <thead><tr><th>ID</th><th>Name</th><th>SKU</th><th>Price</th><th>Qty</th><th>CategoryId</th><th>SupplierId</th><th>Actions</th></tr></thead>
         <tbody>
           {items.map(item => (

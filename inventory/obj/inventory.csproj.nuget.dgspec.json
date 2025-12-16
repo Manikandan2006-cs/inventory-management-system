@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\manik\\source\\repos\\inventory\\inventory.csproj": {}
+    "C:\\Users\\manik\\source\\repos\\inventory management system\\inventory\\inventory.csproj": {}
   },
   "projects": {
-    "C:\\Users\\manik\\source\\repos\\inventory\\inventory.csproj": {
+    "C:\\Users\\manik\\source\\repos\\inventory management system\\inventory\\inventory.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\manik\\source\\repos\\inventory\\inventory.csproj",
+        "projectUniqueName": "C:\\Users\\manik\\source\\repos\\inventory management system\\inventory\\inventory.csproj",
         "projectName": "inventory",
-        "projectPath": "C:\\Users\\manik\\source\\repos\\inventory\\inventory.csproj",
+        "projectPath": "C:\\Users\\manik\\source\\repos\\inventory management system\\inventory\\inventory.csproj",
         "packagesPath": "C:\\Users\\manik\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\manik\\source\\repos\\inventory\\obj\\",
+        "outputPath": "C:\\Users\\manik\\source\\repos\\inventory management system\\inventory\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
